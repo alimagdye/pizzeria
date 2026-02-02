@@ -1,0 +1,45 @@
+{
+    "name": "padre-ginos",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite",
+        "preview": "vite preview",
+        "format": "prettier --write .",
+        "lint": "eslint",
+        "test": "vitest",
+        "test:ui": "vitest --ui",
+        "coverage": "vitest --coverage"
+    },
+    "keywords": [],
+    "author": "Ali Magdy",
+    "license": "ISC",
+    "type": "module",
+    "devDependencies": {
+        "@tanstack/eslint-plugin-query": "^5.59.7",
+        "@tanstack/react-query-devtools": "^5.59.13",
+        "@tanstack/router-devtools": "^1.65.0",
+        "@tanstack/router-plugin": "^1.65.0",
+        "@testing-library/react": "^16.0.1",
+        "@vitejs/plugin-react": "^4.3.1",
+        "@vitest/coverage-v8": "^4.0.18",
+        "@vitest/ui": "^4.0.18",
+        "eslint": "^9.9.1",
+        "eslint-config-prettier": "^9.1.0",
+        "eslint-plugin-react": "^7.37.1",
+        "globals": "^15.9.0",
+        "happy-dom": "^20.4.0",
+        "prettier": "^3.7.4",
+        "vite": "^7.3.0",
+        "vitest": "^4.0.18",
+        "vitest-fetch-mock": "^0.3.0"
+    },
+    "dependencies": {
+        "@tanstack/react-query": "^5.59.13",
+        "@tanstack/react-router": "^1.65.0",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1"
+    }
+}
